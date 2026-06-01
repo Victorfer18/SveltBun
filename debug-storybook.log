@@ -1,0 +1,60 @@
+[11:47:17.955] [INFO] Running addon-a11y-addon-test automigration
+[11:47:17.955] [DEBUG] Extracting storybook data...
+[11:47:17.955] [DEBUG] Getting Storybook info...
+[11:47:17.966] [DEBUG] Loading main config...
+[11:47:17.966] [DEBUG] Getting stories paths...
+[11:47:18.047] [DEBUG] Getting package manager...
+[11:47:18.058] [DEBUG] Getting package.json info for C:/Projetos/POGS/SveltBun/package.json...
+[11:47:18.058] [DEBUG] Getting Storybook version...
+[11:47:18.058] [DEBUG] Detecting CSF factory usage...
+[11:47:18.085] [INFO] Checking possible migrations..
+[11:47:18.086] [DEBUG] Running [36maddon-a11y-addon-test[39m migration checks
+[11:47:18.089] [DEBUG] End of [36maddon-a11y-addon-test[39m migration checks
+[11:47:18.089] [INFO] 🔎 found a '[36maddon-a11y-addon-test[39m' migration:
+[11:47:18.092] [INFO] ✅ ran [36maddon-a11y-addon-test[39m migration
+[11:47:18.092] [INFO] [32mMigration check ran successfully[39m
+[11:47:18.092] [INFO] [1mSuccessful migrations:[22m
+
+[32maddon-a11y-addon-test[39m
+
+─────────────────────────────────────────────────
+
+If you'd like to run the migrations again, you can do so by running 
+[36mnpx storybook automigrate[39m
+
+The automigrations try to migrate common patterns in your project, but might not contain everything needed to migrate to the latest version of Storybook.
+
+Please check the changelog and migration guide for manual migrations and more information: 
+https://storybook.js.org/docs/releases/migration-guide?ref=upgrade
+And reach out on Discord if you need help: https://discord.gg/storybook
+[11:47:18.092] [INFO] Installing dependencies...
+[11:47:18.093] [DEBUG] Executing command: npm install
+[11:47:55.088] [ERROR] Installation of dependencies failed! {"error":"ExecaError: Command failed with exit code 1: npm.cmd install\n\nnpm error code EBADENGINE\nnpm error engine Unsupported engine\nnpm error engine Not compatible with your version of node/npm: @eslint/compat@2.1.0\nnpm error notsup Not compatible with your version of node/npm: @eslint/compat@2.1.0\nnpm error notsup Required: {\"node\":\"^20.19.0 || ^22.13.0 || >=24\"}\nnpm error notsup Actual:   {\"npm\":\"10.9.2\",\"node\":\"v23.4.0\"}\nnpm error A complete log of this run can be found in: C:\\Users\\victor.magalhaes\\AppData\\Local\\npm-cache\\_logs\\2026-06-01T14_47_19_038Z-debug-0.log\n    at getFinalError (file:///C:/Users/victor.magalhaes/AppData/Local/npm-cache/_npx/3f7507962bb7e7cb/node_modules/storybook/dist/_node-chunks/chunk-PNYLLFX3.js:11559:10)\n    at makeError (file:///C:/Users/victor.magalhaes/AppData/Local/npm-cache/_npx/3f7507962bb7e7cb/node_modules/storybook/dist/_node-chunks/chunk-PNYLLFX3.js:13095:15)\n    at getAsyncResult (file:///C:/Users/victor.magalhaes/AppData/Local/npm-cache/_npx/3f7507962bb7e7cb/node_modules/storybook/dist/_node-chunks/chunk-PNYLLFX3.js:15741:158)\n    at handlePromise (file:///C:/Users/victor.magalhaes/AppData/Local/npm-cache/_npx/3f7507962bb7e7cb/node_modules/storybook/dist/_node-chunks/chunk-PNYLLFX3.js:15727:162)\n    at async Object.executeTaskWithSpinner (file:///C:/Users/victor.magalhaes/AppData/Local/npm-cache/_npx/3f7507962bb7e7cb/node_modules/storybook/dist/_node-chunks/chunk-3BPHYDN5.js:3683:11)\n    at async NPMProxy.installDependencies (file:///C:/Users/victor.magalhaes/AppData/Local/npm-cache/_npx/3f7507962bb7e7cb/node_modules/storybook/dist/_node-chunks/chunk-PNYLLFX3.js:9700:5)\n    at async NPMProxy.installDependencies (file:///C:/Users/victor.magalhaes/AppData/Local/npm-cache/_npx/3f7507962bb7e7cb/node_modules/storybook/dist/_node-chunks/chunk-PNYLLFX3.js:16433:7)\n    at async doAutomigrate (file:///C:/Users/victor.magalhaes/AppData/Local/npm-cache/_npx/3f7507962bb7e7cb/node_modules/@storybook/cli/dist/_node-chunks/run-YXTQBW3D.js:8224:32)\n    at async file:///C:/Users/victor.magalhaes/AppData/Local/npm-cache/_npx/3f7507962bb7e7cb/node_modules/@storybook/cli/dist/_node-chunks/run-YXTQBW3D.js:10614:90\n    at async withTelemetry (file:///C:/Users/victor.magalhaes/AppData/Local/npm-cache/_npx/3f7507962bb7e7cb/node_modules/storybook/dist/_node-chunks/chunk-CUZMMOHY.js:655:12)"}
+[11:47:55.088] [ERROR] [38;2;241;97;97mExecaError: Command failed with exit code 1: npm.cmd install
+
+npm error code EBADENGINE
+npm error engine Unsupported engine
+npm error engine Not compatible with your version of node/npm: @eslint/compat@2.1.0
+npm error notsup Not compatible with your version of node/npm: @eslint/compat@2.1.0
+npm error notsup Required: {"node":"^20.19.0 || ^22.13.0 || >=24"}
+npm error notsup Actual:   {"npm":"10.9.2","node":"v23.4.0"}
+npm error A complete log of this run can be found in: C:\Users\victor.magalhaes\AppData\Local\npm-cache\_logs\2026-06-01T14_47_19_038Z-debug-0.log[39m
+    at getFinalError (file:///C:/Users/victor.magalhaes/AppData/Local/npm-cache/_npx/3f7507962bb7e7cb/node_modules/storybook/dist/_node-chunks/chunk-PNYLLFX3.js:11559:10)
+    at makeError (file:///C:/Users/victor.magalhaes/AppData/Local/npm-cache/_npx/3f7507962bb7e7cb/node_modules/storybook/dist/_node-chunks/chunk-PNYLLFX3.js:13095:15)
+    at getAsyncResult (file:///C:/Users/victor.magalhaes/AppData/Local/npm-cache/_npx/3f7507962bb7e7cb/node_modules/storybook/dist/_node-chunks/chunk-PNYLLFX3.js:15741:158)
+    at handlePromise (file:///C:/Users/victor.magalhaes/AppData/Local/npm-cache/_npx/3f7507962bb7e7cb/node_modules/storybook/dist/_node-chunks/chunk-PNYLLFX3.js:15727:162)
+    at async Object.executeTaskWithSpinner (file:///C:/Users/victor.magalhaes/AppData/Local/npm-cache/_npx/3f7507962bb7e7cb/node_modules/storybook/dist/_node-chunks/chunk-3BPHYDN5.js:3683:11)
+    at async NPMProxy.installDependencies (file:///C:/Users/victor.magalhaes/AppData/Local/npm-cache/_npx/3f7507962bb7e7cb/node_modules/storybook/dist/_node-chunks/chunk-PNYLLFX3.js:9700:5)
+    at async NPMProxy.installDependencies (file:///C:/Users/victor.magalhaes/AppData/Local/npm-cache/_npx/3f7507962bb7e7cb/node_modules/storybook/dist/_node-chunks/chunk-PNYLLFX3.js:16433:7)
+    at async doAutomigrate (file:///C:/Users/victor.magalhaes/AppData/Local/npm-cache/_npx/3f7507962bb7e7cb/node_modules/@storybook/cli/dist/_node-chunks/run-YXTQBW3D.js:8224:32)
+    at async file:///C:/Users/victor.magalhaes/AppData/Local/npm-cache/_npx/3f7507962bb7e7cb/node_modules/@storybook/cli/dist/_node-chunks/run-YXTQBW3D.js:10614:90
+    at async withTelemetry (file:///C:/Users/victor.magalhaes/AppData/Local/npm-cache/_npx/3f7507962bb7e7cb/node_modules/storybook/dist/_node-chunks/chunk-CUZMMOHY.js:655:12)
+[11:47:56.432] [ERROR] ExecaError: Command failed with exit code 1: npm.cmd install
+
+npm error code EBADENGINE
+npm error engine Unsupported engine
+npm error engine Not compatible with your version of node/npm: @eslint/compat@2.1.0
+npm error notsup Not compatible with your version of node/npm: @eslint/compat@2.1.0
+npm error notsup Required: {"node":"^20.19.0 || ^22.13.0 || >=24"}
+npm error notsup Actual:   {"npm":"10.9.2","node":"v23.4.0"}
+npm error A complete log of this run can be found in: C:\Users\victor.magalhaes\AppData\Local\npm-cache\_logs\2026-06-01T14_47_19_038Z-debug-0.log
